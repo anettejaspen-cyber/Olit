@@ -1,0 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@420;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  /* Premium Cyberpunk / Cyber-Luxury Accents */
+  --color-gold-light: #fef08a;
+  --color-gold-hover: #fcf3cf;
+  --color-luxury-amber: #f59e0b;
+  --color-tech-neon: #10b981;
+  --color-tech-blue: #22d3ee; /* Align to the theme's high-vibe cyan #22d3ee */
+  --color-tech-purple: #a855f7;
+  --color-tech-pink: #ec4899;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #050505; /* Immersive UI design system background black */
+    color: #ffffff;
+  }
+  
+  body {
+    overflow-x: hidden;
+    background-color: #050505;
+  }
+
+  /* Custom scrollbar matching sleek theme */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #050505;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(255, 255, 255, 0.25);
+  }
+}
+
+/* Immersive UI Specific Classes */
+.glass {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glow-cyan {
+  box-shadow: 0 0 20px rgba(34, 211, 238, 0.2);
+}
+
+.glow-text {
+  text-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+}
+
+.card-3d {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5), inset 0 1px 1px rgba(255,255,255,0.1);
+}
+.card-3d:hover {
+  transform: translateY(-4px) scale(1.02);
+  box-shadow: 0 15px 40px rgba(34, 211, 238, 0.15), inset 0 1px 1.5px rgba(255,255,255,0.2);
+}
+
+.bg-grid {
+  background-image: radial-gradient(rgba(255,255,255,0.05) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+/* 3D Glassmorphism Utilities */
+.glassmorphism {
+  background: rgba(5, 5, 5, 0.75);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glassmorphism-light {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.glassmorphism-card {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.02) 0%, rgba(5, 5, 5, 0.95) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.7);
+}
+
+.pulsing-glow {
+  box-shadow: 0 0 20px rgba(34, 211, 238, 0.15);
+  animation: pulsing-shadow 3s infinite ease-in-out;
+}
+
+.tech-grid-bg {
+  background-image: 
+    radial-gradient(circle at 50% 50%, rgba(34, 211, 238, 0.04) 0%, transparent 60%),
+    linear-gradient(rgba(255, 255, 255, 0.015) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.015) 1px, transparent 1px);
+  background-size: 100% 100%, 40px 40px, 40px 40px;
+}
+
+@keyframes pulsing-shadow {
+  0%, 100% {
+    box-shadow: 0 0 15px rgba(34, 211, 238, 0.1);
+  }
+  50% {
+    box-shadow: 0 0 30px rgba(34, 211, 238, 0.25);
+  }
+}
+
+/* Perspective settings for Framer Motion 3D */
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+/* Selection outline styling */
+::selection {
+  background-color: #22d3ee;
+  color: #000000;
+}

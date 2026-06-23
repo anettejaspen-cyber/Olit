@@ -1,0 +1,6 @@
+{
+  "name": "Olit Concept",
+  "description": "Premium luxury phone repair, smartphone sales, and tech accessories boutique with high-end interactive features.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
